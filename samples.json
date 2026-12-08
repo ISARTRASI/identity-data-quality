@@ -1,0 +1,7 @@
+{
+  "first": {"key": "demo-key-0001", "body": {"fictional_key": "fiction-0001", "product": "demo_credit"}},
+  "replay": {"key": "demo-key-0001", "body": {"fictional_key": "FICTION 0001", "product": "demo_credit"}},
+  "conflict": {"key": "demo-key-0001", "body": {"fictional_key": "FICTION0001", "product": "demo_account"}},
+  "next": {"key": "demo-key-0002", "body": {"fictional_key": "FICTION0001", "product": "demo_account"}},
+  "status": {"status": "in_review"}
+}
